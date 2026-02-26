@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DerpyDonut Games</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: "Avenir Next", "Segoe UI", sans-serif;
+      background: #f7f3ea;
+      color: #2b2b2b;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+    .logo { width: 120px; margin-bottom: 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+    p { color: #666; margin-bottom: 2rem; }
+    .games {
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .game-card {
+      background: #fffdf9;
+      border: 2px solid #e8e0d0;
+      border-radius: 16px;
+      padding: 2rem 2.5rem;
+      text-decoration: none;
+      color: #2b2b2b;
+      text-align: center;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      width: 220px;
+    }
+    .game-card:hover {
+      border-color: #40636d;
+      box-shadow: 0 4px 16px rgba(64, 99, 109, 0.15);
+    }
+    .game-card .icon { font-size: 3rem; margin-bottom: 0.75rem; }
+    .game-card h2 { font-size: 1.25rem; margin-bottom: 0.25rem; }
+    .game-card .desc { font-size: 0.85rem; color: #888; }
+  </style>
+</head>
+<body>
+  <img class="logo" src="shikaku-codex/donut-logo-2.png" alt="DerpyDonut" />
+  <h1>DerpyDonut Games</h1>
+  <p>Puzzle games for the whole family</p>
+  <div class="games">
+    <a class="game-card" href="shikaku-codex/">
+      <div class="icon">🟫</div>
+      <h2>Shikaku</h2>
+      <div class="desc">Divide the grid into rectangles</div>
+    </a>
+    <a class="game-card" href="rush/">
+      <div class="icon">🍩</div>
+      <h2>Glaze Rush</h2>
+      <div class="desc">Rotate pipes to deliver sprinkles</div>
+    </a>
+  </div>
+</body>
+</html>
